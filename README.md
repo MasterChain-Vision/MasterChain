@@ -19,7 +19,7 @@ A decentralized marketplace to monetize audio engineers' expertise.
 
 ## 加入我们
 如果你是一名开发者，并对这个愿景感到兴奋，我们急需一位 **技术联合创始人 (CTO)**。
-请通过 [你的邮箱/微信] 联系我。
+请通过kellyzhangmusic@gmail.com 联系我。
 
 ## 下一步
 1. 完成详细的技术白皮书。
